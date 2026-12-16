@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dog grooming price calculator: what to charge per groom | PawStack</title><meta name="description" content="Free dog grooming price calculator for groomers. Enter your pay, costs and minutes per dog to get a minimum price for small, medium, large and giant dogs."><link rel="canonical" href="https://pawstackhq.com/grooming-price-calculator.html"><meta property="og:type" content="website"><meta property="og:url" content="https://pawstackhq.com/grooming-price-calculator.html"><meta property="og:site_name" content="PawStack"><meta property="og:title" content="Dog grooming price calculator: what to charge per groom"><meta property="og:description" content="Free dog grooming price calculator for groomers. Enter your pay, costs and minutes per dog to get a minimum price for small, medium, large and giant dogs."><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dog grooming price calculator", "url": "https://pawstackhq.com/grooming-price-calculator.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free calculator for dog groomers: minimum price per groom by dog size from your hourly pay, fixed costs, supplies, card fees and profit."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I price dog grooming by breed or by time?", "acceptedAnswer": {"@type": "Answer", "text": "Price by time. Each size or breed price should come from how long that dog really takes you, multiplied by the hourly pay you want, plus supplies and your share of fixed costs."}}, {"@type": "Question", "name": "How do I calculate what to charge for a dog groom?", "acceptedAnswer": {"@type": "Answer", "text": "Cost per groom = (minutes / 60 x hourly pay) + supplies + monthly fixed costs / grooms per month. Then divide by (1 - profit %) and by (1 - card fee %) to get a minimum price."}}, {"@type": "Question", "name": "How often should groomers raise prices?", "acceptedAnswer": {"@type": "Answer", "text": "Re-run the numbers whenever a cost changes and at least once a year. If your minimum price is above what you charge, you are grooming those dogs at a loss."}}]}</script>
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d2330;background:#fafaf7;line-height:1.5}
+header,main,footer{max-width:1000px;margin:auto;padding:16px}header a{color:inherit;text-decoration:none;font-weight:700;font-size:1.3rem}
+nav a{margin-right:14px;font-size:.95rem}a{color:#1f5fbf}h1{font-size:1.8rem;margin:.3em 0}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{text-align:left;padding:10px;border-bottom:1px solid #e6e6e0;vertical-align:top}
+th{background:#f0efe8;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em}
+tr.feat{background:#fff8e1}.badge{display:inline-block;background:#f2b705;color:#1d2330;font-size:.72rem;font-weight:700;padding:1px 7px;border-radius:9px;margin-left:6px}
+.tag{display:inline-block;background:#eef3fb;color:#1f4f99;font-size:.75rem;padding:1px 7px;border-radius:9px;margin:1px}
+.filters button{border:1px solid #c9c9c0;background:#fff;padding:5px 11px;border-radius:16px;margin:2px;cursor:pointer}.filters button.on{background:#1d2330;color:#fff}
+.box{background:#fff;border:1px solid #e6e6e0;border-radius:8px;padding:16px;margin:14px 0}.cta{display:inline-block;background:#1d2330;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none}
+footer{font-size:.8rem;color:#666}
+</style></head><body><header><a href="/">PawStack</a> <small>independent directory of pet business software</small><br><nav><a href="/">All software</a><a href="/best-mobile-grooming-software.html">For mobile dog groomers</a><a href="/best-boarding-daycare-software.html">For boarding and daycare</a><a href="/best-grooming-salon-software.html">For grooming salons</a><a href="/grooming-price-calculator.html">Grooming price calculator</a><a href="/featured.html">For vendors</a></nav></header>
+<main><style>
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:760px){.calc{grid-template-columns:1fr}}
+.calc label{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f0efe8;font-size:.95rem}
+.calc input{width:96px;padding:6px 8px;border:1px solid #c9c9c0;border-radius:6px;font-size:1rem;text-align:right}
+.calc h2{font-size:1.05rem;margin:.2em 0 .4em}.hint{color:#666;font-size:.8rem;display:block}
+.res td.price{font-size:1.25rem;font-weight:700}.res td{padding:8px}.kpi{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.kpi div{background:#f0efe8;border-radius:8px;padding:8px 12px;flex:1;min-width:140px}.kpi b{display:block;font-size:1.2rem}
+.faq h3{font-size:1rem;margin:1.1em 0 .2em}
+@media print{header nav,footer,.noprint{display:none}}
+</style>
+<h1>Dog grooming price calculator</h1>
+<p>Work out what to charge per groom from <b>your</b> numbers: the pay you want, your monthly costs, how many dogs you do and how long each size takes. It gives a minimum price for each dog size that covers everything and leaves the profit you set. Free, no sign-up, nothing is saved or sent anywhere.</p>
+
+<div class="calc">
+ <div class="box">
+  <h2>1. Your business</h2>
+  <label><span>Pay you want per hour ($)<span class="hint">for you or a groomer's wage</span></span><input id="wage" type="number" min="0" step="1" value="25"></label>
+  <label><span>Fixed costs per month ($)<span class="hint">rent or van, insurance, software, phone</span></span><input id="fixed" type="number" min="0" step="50" value="1500"></label>
+  <label><span>Grooms per month<span class="hint">a realistic month, not your best</span></span><input id="grooms" type="number" min="1" step="5" value="120"></label>
+  <label><span>Supplies per groom ($)<span class="hint">shampoo, blades, towels, bows</span></span><input id="supplies" type="number" min="0" step="0.5" value="4"></label>
+  <label><span>Card fee (%)<span class="hint">what your card processor takes</span></span><input id="fee" type="number" min="0" max="20" step="0.1" value="3"></label>
+  <label><span>Profit on top (%)<span class="hint">money left after all costs</span></span><input id="margin" type="number" min="0" max="80" step="1" value="15"></label>
+ </div>
+ <div class="box">
+  <h2>2. Minutes per full groom</h2>
+  <label><span>Small (under 20 lb)</span><input id="m_s" type="number" min="0" step="5" value="60"></label>
+  <label><span>Medium (20–50 lb)</span><input id="m_m" type="number" min="0" step="5" value="90"></label>
+  <label><span>Large (50–90 lb)</span><input id="m_l" type="number" min="0" step="5" value="120"></label>
+  <label><span>Giant (90 lb+)</span><input id="m_x" type="number" min="0" step="5" value="150"></label>
+  <label><span>Extra for doodles / heavy coats</span><input id="m_d" type="number" min="0" step="5" value="30"></label>
+  <label><span>Bath &amp; tidy (any size, avg.)</span><input id="m_b" type="number" min="0" step="5" value="45"></label>
+  <p class="hint">Time it hands-on, from check-in to pick-up ready. Defaults are placeholders: replace them with your own.</p>
+ </div>
+</div>
+
+<div class="box res" aria-live="polite">
+ <h2>Your minimum prices</h2>
+ <div class="kpi">
+  <div>Fixed cost per groom<b id="k_fixed">–</b></div>
+  <div>Grooms to break even at your medium price<b id="k_be">–</b></div>
+  <div>Monthly profit at these prices<b id="k_profit">–</b></div>
+ </div>
+ <table><thead><tr><th>Service</th><th>Your cost</th><th>Minimum price</th><th>Rounded</th></tr></thead><tbody id="out"></tbody></table>
+ <p class="hint">Rounded = next $5 up. Cost = (minutes ÷ 60 × hourly pay) + supplies + fixed cost per groom. Price = cost ÷ (1 − profit %) ÷ (1 − card fee %). Monthly profit assumes your grooms are split evenly across the four sizes.</p>
+ <p class="noprint"><button class="cta" onclick="window.print()" style="border:0;cursor:pointer">Print my price sheet</button> <a id="share" href="#">Copy a link to these numbers</a></p>
+</div>
+
+<div class="box">
+ <b>Booking these dogs?</b> Compare grooming software side by side: <a href="/best-grooming-salon-software.html">salon software</a> · <a href="/best-mobile-grooming-software.html">mobile grooming software</a>.
+</div>
+
+<section class="faq">
+<h2>How to price dog grooming</h2>
+<h3>Should I price by breed or by time?</h3>
+<p>Time is what you actually sell. A price list by breed is easy for customers, but each breed price should come from how long that dog really takes you. Use this calculator with the minutes for a typical dog in each size, then adjust a breed up or down if it reliably takes longer or shorter.</p>
+<h3>Why include fixed costs in every groom?</h3>
+<p>Rent, insurance, software and your van are paid whether you groom 60 dogs or 160. Spreading them over a realistic month shows what each groom has to carry. If you groom fewer dogs, each one has to carry more, which is why a slow month hurts.</p>
+<h3>What about matted dogs and difficult handling?</h3>
+<p>Many groomers add a per-15-minute fee for de-matting or extra handling time. Use your hourly figure divided by four as a starting point, and say so on your price list before the appointment.</p>
+<h3>How often should I raise prices?</h3>
+<p>Re-run your numbers whenever a cost changes (rent, supplies, card fees) and at least once a year. If your minimum price is above what you charge now, you are paying to groom those dogs.</p>
+<h3>What should I charge compared with groomers near me?</h3>
+<p>Check what local groomers charge, but treat the result here as your floor. Charging less than your own minimum means working at a loss, whatever others charge.</p>
+</section>
+<script>
+(function(){
+const ids=["wage","fixed","grooms","supplies","fee","margin","m_s","m_m","m_l","m_x","m_d","m_b"];
+const $=id=>document.getElementById(id);
+const q=new URLSearchParams(location.search);ids.forEach(i=>{if(q.has(i)&&!isNaN(+q.get(i)))$(i).value=q.get(i)});
+const usd=n=>isFinite(n)?"$"+n.toFixed(2):"–";
+function calc(){
+ const v={};ids.forEach(i=>v[i]=Math.max(0,parseFloat($(i).value)||0));
+ const fixedPer=v.grooms>0?v.fixed/v.grooms:NaN;
+ const div=(1-Math.min(v.margin,95)/100)*(1-Math.min(v.fee,95)/100);
+ const rows=[["Small",v.m_s],["Medium",v.m_m],["Large",v.m_l],["Giant",v.m_x],["Medium doodle / heavy coat",v.m_m+v.m_d],["Bath & tidy",v.m_b]];
+ let html="";const prices={};
+ rows.forEach(([n,m])=>{const cost=m/60*v.wage+v.supplies+fixedPer;const p=cost/div;prices[n]=p;
+  html+=`<tr><td>${n}<br><span class="hint">${m} min</span></td><td>${usd(cost)}</td><td>${usd(p)}</td><td class="price">${isFinite(p)?"$"+Math.ceil(p/5)*5:"–"}</td></tr>`});
+ $("out").innerHTML=html;
+ $("k_fixed").textContent=usd(fixedPer);
+ const pm=prices["Medium"],varM=v.m_m/60*v.wage+v.supplies,netM=pm*(1-v.fee/100)-varM;
+ $("k_be").textContent=netM>0?Math.ceil(v.fixed/netM)+" / month":"never at these numbers";
+ const avg=(["Small","Medium","Large","Giant"].reduce((s,k)=>s+prices[k],0))/4;
+ const avgVar=([v.m_s,v.m_m,v.m_l,v.m_x].reduce((s,m)=>s+m,0)/4)/60*v.wage+v.supplies;
+ $("k_profit").textContent=usd(v.grooms*(avg*(1-v.fee/100)-avgVar)-v.fixed);
+ const p=new URLSearchParams();ids.forEach(i=>p.set(i,$(i).value));$("share").dataset.url=location.origin+location.pathname+"?"+p;
+}
+ids.forEach(i=>$(i).addEventListener("input",calc));
+$("share").onclick=e=>{e.preventDefault();const u=e.target.dataset.url;history.replaceState(null,"",u);(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>e.target.textContent="Link copied",()=>e.target.textContent="Link is in your address bar")};
+calc();
+})();
+</script>
+</main><footer>Run by Legacy Operations & Solutions LLC. Listings are free; featured spots are paid and marked "Featured". Vendors: see something wrong in your listing? <a href="/contact.html">Tell us the fix</a> and we'll update it.
+Updated 2026-12-16.</footer></body></html>
