@@ -1,0 +1,90 @@
+# PawStack
+
+> Free, independent directory of local pet groomers in Downriver and Metro Detroit, Michigan, and a comparison of 60 software tools for pet grooming, boarding and daycare businesses. Listings are free; paid spots are labelled Featured. Facts come from each business's own public pages.
+
+## Find a groomer
+- [Groomer search by zip code](https://pawstackhq.com/groomers/): 18 groomers with address and phone
+- [Pet groomers in Brownstown Twp, MI](https://pawstackhq.com/groomers/brownstown-twp.html)
+- [Pet groomers in Flat Rock, MI](https://pawstackhq.com/groomers/flat-rock.html)
+- [Pet groomers in Gibraltar, MI](https://pawstackhq.com/groomers/gibraltar.html)
+- [Pet groomers in Lincoln Park, MI](https://pawstackhq.com/groomers/lincoln-park.html)
+- [Pet groomers in Livonia, MI](https://pawstackhq.com/groomers/livonia.html)
+- [Pet groomers in Riverview, MI](https://pawstackhq.com/groomers/riverview.html)
+- [Pet groomers in Southgate, MI](https://pawstackhq.com/groomers/southgate.html)
+- [Pet groomers in Taylor, MI](https://pawstackhq.com/groomers/taylor.html)
+- [Pet groomers in Trenton, MI](https://pawstackhq.com/groomers/trenton.html)
+- [Pet groomers in Woodhaven, MI](https://pawstackhq.com/groomers/woodhaven.html)
+- [Pet groomers in Wyandotte, MI](https://pawstackhq.com/groomers/wyandotte.html)
+
+## Pet business software
+- [All software compared](https://pawstackhq.com/software/): price, free trial, platforms
+- [Software for mobile dog groomers](https://pawstackhq.com/best-mobile-grooming-software.html)
+- [Software for boarding and daycare](https://pawstackhq.com/best-boarding-daycare-software.html)
+- [Software for grooming salons](https://pawstackhq.com/best-grooming-salon-software.html)
+- [4d Pet Booking Software](https://pawstackhq.com/software/4d-pet-booking-software.html): Booking and invoicing for kennels, groomers, walkers and other pet services.
+- [Allpaws](https://pawstackhq.com/software/allpaws.html): Business software for pet boarding, daycare and grooming facilities: bookings, client records and payments.
+- [Animal Friends OS](https://pawstackhq.com/software/animal-friends-os.html): Management for groomers, boarding, daycare and training, with QuickBooks sync.
+- [Argus Pet](https://pawstackhq.com/software/argus-pet.html): Cloud salon software for groomers: booking, records, checkout, commissions (no card processing).
+- [Bandana](https://pawstackhq.com/software/bandana.html): Web software for grooming, mobile grooming, boarding and daycare with check-in/out.
+- [BarkleyHQ](https://pawstackhq.com/software/barkleyhq.html): Browser-based groomer system with POS, online booking and client management.
+- [Bookibble](https://pawstackhq.com/software/bookibble.html): Online booking and scheduling for dog grooming salons with automated reminders.
+- [Bristle](https://pawstackhq.com/software/bristle.html): Booking for independent US dog grooming salons: groomer lanes, standing appointments, waitlists.
+- [BusyPaws](https://pawstackhq.com/software/busypaws.html): Booking and management for boarding, daycare, grooming and training facilities.
+- [Cuddles](https://pawstackhq.com/software/cuddles.html): Grooming software with mobile apps, also covering daycare, boarding, training and walking. Free for 30 days.
+- [DaySmart Pet](https://pawstackhq.com/software/daysmart-pet.html): Cloud grooming, daycare and boarding software with pet profiles, payments and marketing.
+- [Doxford](https://pawstackhq.com/software/doxford.html): Software for pet sitters, walkers, groomers and boarding: scheduling, client and pet records, billing.
+- [Easy Busy Pets](https://pawstackhq.com/software/easy-busy-pets.html): Scheduling, invoicing, CRM and reporting for pet businesses.
+- [Easy Pet](https://pawstackhq.com/software/easy-pet.html): Web system for grooming, daycare, boarding and vet practices.
+- [Envision Paws](https://pawstackhq.com/software/envision-paws.html): Grooming software: management, marketing, retail and mobile checkout.
+- [Gingr](https://pawstackhq.com/software/gingr.html): Software for boarding kennels, daycares, grooming salons, trainers and dog parks: online scheduling, payments, pet parent app, report cards, analytics.
+- [GroomCaptain](https://pawstackhq.com/software/groomcaptain.html): Scheduling and online booking for mobile dog groomers, with route planning.
+- [Groomer.io](https://pawstackhq.com/software/groomer-io.html): Software and website platform for salon and mobile groomers, with routing.
+- [Groomify](https://pawstackhq.com/software/groomify.html): Grooming software with AI call answering, scheduling, CRM and marketing.
+- [GrooMore](https://pawstackhq.com/software/groomore.html): Cloud grooming software for dog, cat, salon and mobile groomers.
+- [GroomProPOS](https://pawstackhq.com/software/groompropos.html): Groomer point-of-sale and business app by Punchey: online presence, client engagement and loyalty.
+- [Groomsoft](https://pawstackhq.com/software/groomsoft.html): Pet grooming business software with a free 30-day demo.
+- [Groomy](https://pawstackhq.com/software/groomy.html): Online CRM and booking for pet grooming businesses.
+- [Happy Pet](https://pawstackhq.com/software/happy-pet.html): Groomer, boarding and daycare management focused on India, the UAE and Southeast Asia: invoicing, scheduling, multi-branch.
+- [HoD Business](https://pawstackhq.com/software/hod-business.html): Platform for grooming, vet clinics and boarding with memberships and QR check-in.
+- [K9Sky](https://pawstackhq.com/software/k9sky.html): Pet care software for resorts, daycares, groomers and walkers; assigns groomers by breed.
+- [Kennel Booker](https://pawstackhq.com/software/kennel-booker.html): Booking for kennels, catteries and daycares, with grooming and training, and live availability.
+- [Kennel Connection](https://pawstackhq.com/software/kennel-connection.html): Hybrid cloud/desktop pet business software with a client portal and one-time pricing.
+- [KennelSoft Avalon](https://pawstackhq.com/software/kennelsoft-avalon.html): Windows grooming and kennel program with point of sale.
+- [MoeGo](https://pawstackhq.com/software/moego.html): Platform for grooming, boarding and daycare: booking, payments, POS, reminders.
+- [My Pet Walker](https://pawstackhq.com/software/my-pet-walker.html): UK booking, time tracking and payments for pet service businesses.
+- [Packyard](https://pawstackhq.com/software/packyard.html): Booking and management for independent and mobile groomers: reminders, texting, payments.
+- [Paw Partner](https://pawstackhq.com/software/paw-partner.html): App connecting pet owners and pet businesses for reservations and vaccine records.
+- [Pawfinity](https://pawstackhq.com/software/pawfinity.html): Grooming software with two-way SMS and email and multi-groomer scheduling.
+- [Pawfora](https://pawstackhq.com/software/pawfora.html): Cloud software for pet shops and grooming salons: booking, pet records, retail checkout.
+- [PawPal](https://pawstackhq.com/software/pawpal.html): UK platform for daycare, boarding and walking with bookings, invoicing and a branded app.
+- [PawsAdmin](https://pawstackhq.com/software/pawsadmin.html): Customer, pet and scheduling software with online booking, payments and report cards.
+- [PawWize](https://pawstackhq.com/software/pawwize.html): Netherlands-based web salon software for groomers: calendar, online booking, records, reminders, POS.
+- [Pet Sitter Plus](https://pawstackhq.com/software/pet-sitter-plus.html): Software for dog walkers, pet sitters and dog daycares: scheduling, billing and client management.
+- [PetConnect](https://pawstackhq.com/software/petconnect.html): Cloud software for grooming, boarding, daycare and retail, with POS and a companion app.
+- [PetExec](https://pawstackhq.com/software/petexec.html): Web software for daycare, grooming, boarding and retail. Now owned by Gingr.
+- [Petista](https://pawstackhq.com/software/petista.html): For mobile groomers: scheduling and maps, text and online booking, payments, photos.
+- [PetLinx](https://pawstackhq.com/software/petlinx.html): Grooming, boarding and daycare software; cloud, desktop or mobile, with add-on modules.
+- [PetManager](https://pawstackhq.com/software/petmanager.html): Windows salon software with per-staff diaries; one-time purchase.
+- [PetPocketbook](https://pawstackhq.com/software/petpocketbook.html): Software for dog walkers and pet sitters: automated billing, scheduling, reminders and in-app messaging.
+- [Precise Petcare](https://pawstackhq.com/software/precise-petcare.html): Cloud software for pet sitting and dog walking companies, including multi-location and franchise businesses.
+- [ProPet Software](https://pawstackhq.com/software/propet-software.html): Cloud kennel, training, daycare, grooming and retail management with a client portal.
+- [Pupline](https://pawstackhq.com/software/pupline.html): Daycare, boarding and cattery software, plus Pupline Solo for walkers, sitters, groomers and trainers.
+- [PupManager](https://pawstackhq.com/software/pupmanager.html): Software for dog trainers, also used by behaviourists, walkers, groomers and daycares: scheduling, session notes, invoicing, client app.
+- [Revelation Pets](https://pawstackhq.com/software/revelation-pets.html): Cloud software for kennels, catteries, daycares and groomers: online booking, SMS and email reminders, payments, QuickBooks/Xero sync.
+- [RevisitCare](https://pawstackhq.com/software/revisitcare.html): Voice AI that answers pet business calls, books appointments and makes reminder calls.
+- [RunLoyal](https://pawstackhq.com/software/runloyal.html): Cloud pet business software with a customer app, staff portal, messaging and POS.
+- [Savvy Pet](https://pawstackhq.com/software/savvy-pet.html): UK dog grooming platform: appointments, client records, payments and staff schedules.
+- [ShakeYourTail](https://pawstackhq.com/software/shakeyourtail.html): Salon and groomer software with colour-coded scheduling and automated messages.
+- [Tailly](https://pawstackhq.com/software/tailly.html): Cloud software for dog grooming salons: appointments, reminders, breed-based pricing.
+- [Talopet](https://pawstackhq.com/software/talopet.html): Cloud software for grooming, mobile grooming, daycare and boarding, with an AI phone receptionist.
+- [Time To Pet](https://pawstackhq.com/software/time-to-pet.html): Software for pet sitters, dog walkers, boarding, daycare and mobile groomers: scheduling, invoicing and payments, client portal, staff and payroll.
+- [UnleashOS](https://pawstackhq.com/software/unleashos.html): Web platform for dog groomers: branded booking, Stripe payments, reminders. Has a free booking plan.
+- [Walkles](https://pawstackhq.com/software/walkles.html): Website, online booking and payments for pet care professionals.
+- [Woof](https://pawstackhq.com/software/woof.html): Web grooming management: booking, pet records, reminders, waitlists, payments, report cards.
+
+## Tools
+- [Dog grooming price calculator](https://pawstackhq.com/grooming-price-calculator.html): minimum price per groom by dog size
+
+## About
+- [How we list](https://pawstackhq.com/about.html)
+- Contact: pawstack.listings@gmail.com
