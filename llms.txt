@@ -31,7 +31,7 @@
 - [Bristle](https://pawstackhq.com/software/bristle.html): Booking for independent US dog grooming salons: groomer lanes, standing appointments, waitlists.
 - [BusyPaws](https://pawstackhq.com/software/busypaws.html): Booking and management for boarding, daycare, grooming and training facilities.
 - [CorgiHero](https://pawstackhq.com/software/corgihero.html): US software for boarding, daycare, grooming and training: online booking, check-in desk, bulk text and email.
-- [Cuddles](https://pawstackhq.com/software/cuddles.html): Grooming software with mobile apps, also covering daycare, boarding, training and walking. Free for 30 days.
+- [Cuddles](https://pawstackhq.com/software/cuddles.html): Grooming software with mobile apps, also covering daycare, boarding, training and walking. 14-day free trial.
 - [DaySmart Pet](https://pawstackhq.com/software/daysmart-pet.html): Cloud grooming, daycare and boarding software with pet profiles, payments and marketing.
 - [Doxford](https://pawstackhq.com/software/doxford.html): Software for pet sitters, walkers, groomers and boarding: scheduling, client and pet records, billing.
 - [Easy Busy Pets](https://pawstackhq.com/software/easy-busy-pets.html): Scheduling, invoicing, CRM and reporting for pet businesses.
@@ -87,6 +87,7 @@
 - [Woof](https://pawstackhq.com/software/woof.html): Web grooming management: booking, pet records, reminders, waitlists, payments, report cards.
 
 ## Tools
+- [How much does dog grooming cost?](https://pawstackhq.com/dog-grooming-cost.html): typical price by dog size, coat and service, with sources
 - [Dog grooming price calculator](https://pawstackhq.com/grooming-price-calculator.html): minimum price per groom by dog size
 
 ## About
