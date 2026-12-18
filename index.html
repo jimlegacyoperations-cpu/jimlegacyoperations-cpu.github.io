@@ -42,4 +42,7 @@ document.querySelectorAll('.filters button').forEach(function(b){b.onclick=funct
 var s=document.getElementById('q');if(s)s.oninput=function(){q=s.value.toLowerCase().trim();run()}})();</script></main>
 <footer><div class="wrap">PawStack is run by Legacy Operations &amp; Solutions LLC. Listings are free. Paid spots are always marked "Featured". We don't copy reviews, ratings or photos from other sites.
 Something wrong in a listing? <a href="mailto:pawstack.listings@gmail.com?subject=Listing%20fix">Tell us the fix</a> and we'll update it. <a href="/about.html">How we list</a> · <a href="/badge.html">Listed? Get the badge</a> · <a href="/contact.html">Contact</a> · Updated 2026-12-17.</div></footer>
-<script>(function(){var k=(location.pathname.replace(/\.html$/,'').replace(/^\/|\/$/g,'').replace(/[^a-z0-9]+/gi,'-')||'home').slice(0,60);fetch('https://abacus.jasoncameron.dev/hit/pawstackhq/'+k).catch(function(){});})();</script></body></html>
+<script>(function(){var A='https://abacus.jasoncameron.dev/hit/pawstackhq/',k=(location.pathname.replace(/\.html$/,'').replace(/^\/|\/$/g,'').replace(/[^a-z0-9]+/gi,'-')||'home').slice(0,60);fetch(A+k).catch(function(){});
+if(navigator.webdriver||!/^(home|featured|badge|downriver-dog-grooming-prices|groomers.*)$/.test(k))return;var d=0,ev=['scroll','pointerdown','keydown','touchstart'];
+function f(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,f,true)});fetch(A+('e-'+k).slice(0,60)).catch(function(){});}
+ev.forEach(function(e){addEventListener(e,f,{capture:true,passive:true})});setTimeout(function(){if(document.visibilityState==='visible'&&document.hasFocus())f();},10000);})();</script></body></html>
