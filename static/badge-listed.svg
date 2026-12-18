@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-label="Listed on PawStack">
+<rect x="0.5" y="0.5" width="149" height="43" rx="9" fill="#ffffff" stroke="#1f6f6a"/>
+<g fill="#1f6f6a"><ellipse cx="22" cy="27" rx="7" ry="6"/><circle cx="14" cy="18" r="3"/><circle cx="19.5" cy="13" r="3"/><circle cx="25" cy="13" r="3"/><circle cx="30.5" cy="18" r="3"/></g>
+<text x="44" y="18" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="10" fill="#556">Listed on</text>
+<text x="44" y="34" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="17" font-weight="800" fill="#1d2330">PawStack</text>
+</svg>
