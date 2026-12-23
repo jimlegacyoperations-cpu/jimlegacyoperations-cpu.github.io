@@ -136,11 +136,11 @@ run();
 </script>
 </main>
 <footer><div class="wrap">PawStack is run by Legacy Operations &amp; Solutions LLC. Listings are free. Paid spots are always marked "Featured". We don't copy reviews, ratings or photos from other sites.
-Something wrong in a listing? <a href="mailto:pawstack.listings@gmail.com?subject=Listing%20fix">Tell us the fix</a> and we'll update it. <a href="/about.html">How we list</a> · <a href="/badge.html">Listed? Get the badge</a> · <a href="/contact.html">Contact</a> · Updated 2026-12-21.</div></footer>
+Something wrong in a listing? <a href="mailto:pawstack.listings@gmail.com?subject=Listing%20fix">Tell us the fix</a> and we'll update it. <a href="/about.html">How we list</a> · <a href="/badge.html">Listed? Get the badge</a> · <a href="/contact.html">Contact</a> · Updated 2026-12-22.</div></footer>
 <script>(function(){var A='https://abacus.jasoncameron.dev/hit/pawstackhq/',k=(location.pathname.replace(/\.html$/,'').replace(/^\/|\/$/g,'').replace(/[^a-z0-9]+/gi,'-')||'home').slice(0,60);fetch(A+k).catch(function(){});
-var T=/[?&]src=email(&|$)/.test(location.search||'');if(T&&!navigator.webdriver)fetch(A+'tag-email').catch(function(){});
+var T=/[?&]src=email(&|$)/.test(location.search||'');if(T&&!navigator.webdriver){fetch(A+'tag-email').catch(function(){});fetch(A+('tag-email-'+k).slice(0,60)).catch(function(){});}
 if(navigator.webdriver||!/^(home|featured|badge|downriver-dog-grooming-prices|groomers.*)$/.test(k))return;var d=0,ev=['scroll','pointerdown','keydown','touchstart'];
 function src(){if(T)return 'email';var r='';try{r=(document.referrer?new URL(document.referrer).hostname:'').toLowerCase()}catch(x){r='?'}
 return !r?'direct':/pawstackhq\.com$/.test(r)?'internal':/(^|\.)(google|bing|duckduckgo|yahoo|ecosia|brave|yandex)\./.test(r)?'search':/(chatgpt|openai|perplexity|claude|gemini|copilot|you\.com)/.test(r)?'ai':/(mail\.|outlook|proton)/.test(r)?'email':/(facebook|instagram|reddit|t\.co$|twitter|x\.com|linkedin|nextdoor|pinterest|threads)/.test(r)?'social':'other'}
-function f(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,f,true)});fetch(A+('e-'+k).slice(0,60)).catch(function(){});fetch(A+'src-'+src()).catch(function(){});}
+function f(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,f,true)});fetch(A+('e-'+k).slice(0,60)).catch(function(){});fetch(A+'src-'+src()).catch(function(){});if(T)fetch(A+('tag-e-'+k).slice(0,60)).catch(function(){});}
 ev.forEach(function(e){addEventListener(e,f,{capture:true,passive:true})});setTimeout(function(){if(document.visibilityState==='visible'&&document.hasFocus())f();},10000);})();</script></body></html>
