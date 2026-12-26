@@ -64,7 +64,7 @@
 - [PawWize](https://pawstackhq.com/software/pawwize.html): Netherlands-based web salon software for groomers: calendar, online booking, records, reminders, POS.
 - [Pet Sitter Plus](https://pawstackhq.com/software/pet-sitter-plus.html): Software for dog walkers, pet sitters and dog daycares: scheduling, billing and client management.
 - [PetConnect](https://pawstackhq.com/software/petconnect.html): Cloud software for grooming, boarding, daycare and retail, with POS and a companion app.
-- [PetCRM](https://pawstackhq.com/software/petcrm.html): Web app for groomers, trainers, walkers and sitters: online booking, team calendar, client and pet profiles.
+- [PetCRM](https://pawstackhq.com/software/petcrm.html): Web app for groomers, boarding, daycare, trainers, walkers and sitters: online booking, team calendar, client and pet profiles.
 - [PetExec](https://pawstackhq.com/software/petexec.html): Web software for daycare, grooming, boarding and retail. Now owned by Gingr.
 - [Petista](https://pawstackhq.com/software/petista.html): For mobile groomers: scheduling and maps, text and online booking, payments, photos.
 - [PetLinx](https://pawstackhq.com/software/petlinx.html): Grooming, boarding and daycare software; cloud, desktop or mobile, with add-on modules.
