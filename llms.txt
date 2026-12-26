@@ -1,6 +1,6 @@
 # PawStack
 
-> Free, independent directory of local pet groomers in Downriver and Metro Detroit, Michigan, and a comparison of 64 software tools for pet grooming, boarding and daycare businesses. Listings are free; paid spots are labelled Featured. Facts come from each business's own public pages.
+> Free, independent directory of local pet groomers in Downriver and Metro Detroit, Michigan, and a comparison of 65 software tools for pet grooming, boarding and daycare businesses. Listings are free; paid spots are labelled Featured. Facts come from each business's own public pages.
 
 ## Find a groomer
 - [Groomer search by zip code](https://pawstackhq.com/groomers/): 20 groomers with address and phone
@@ -60,6 +60,7 @@
 - [Pawfinity](https://pawstackhq.com/software/pawfinity.html): Grooming software with two-way SMS and email and multi-groomer scheduling.
 - [Pawfora](https://pawstackhq.com/software/pawfora.html): Cloud software for pet shops and grooming salons: booking, pet records, retail checkout.
 - [PawPal](https://pawstackhq.com/software/pawpal.html): UK platform for daycare, boarding and walking with bookings, invoicing and a branded app.
+- [PawPass](https://pawstackhq.com/software/pawpass.html): Set up for each business by Launch Automation, a web and app agency: booking for daycare, boarding and grooming, stay updates, vaccination records and room capacity. Their public demo uses sample data ("Demo companies, people and records are fictional.").
 - [PawsAdmin](https://pawstackhq.com/software/pawsadmin.html): Customer, pet and scheduling software with online booking, payments and report cards.
 - [PawWize](https://pawstackhq.com/software/pawwize.html): Netherlands-based web salon software for groomers: calendar, online booking, records, reminders, POS.
 - [Pet Sitter Plus](https://pawstackhq.com/software/pet-sitter-plus.html): Software for dog walkers, pet sitters and dog daycares: scheduling, billing and client management.
